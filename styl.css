@@ -1,0 +1,22 @@
+.menu {
+  list-style: none;
+  border: 1px solid;
+  padding: 0;
+  width: 200px;
+}
+
+.menu li {
+  background-color: #3498db;
+  margin-bottom: 5px;
+  padding: 10px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+  display: block;
+}
+
+.menu li:hover{
+    background-color: black;
+}
